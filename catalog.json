@@ -3917,11 +3917,11 @@
     },
     {
       "name": "Sicilia",
-      "revision": "2026-11-11",
-      "bytes": 303042230,
-      "release": "43573e4abbf841a6032e142892ab31b25f59f32eef6e5fbed175786f4bf8fdb7",
-      "sha256": "82c59b182c78d8f9f9f11df5069389d7e49aba2aa366d41e3f8bb9e4af98ccd9",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-sicilia-43066195902-1/sicilia.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 303855398,
+      "release": "045125332a1f1df95cf58731dc2cb274045f1d12f517116531961a175885544e",
+      "sha256": "754f8e7dbb10f0781b42361d8cb5e10ec8ff8a319335c6f9155010e7c2b4316f",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-sicilia-51958295784-1/sicilia.fdmap"
     },
     {
       "continent": "EU",
