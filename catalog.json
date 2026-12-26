@@ -497,11 +497,11 @@
     },
     {
       "name": "Emilia-Romagna",
-      "revision": "2026-11-11",
-      "bytes": 398093183,
-      "release": "e8833b3360992d3e0a17a047b0490ba56afb46bd330f21f3337974faee7ffeeb",
-      "sha256": "1a3c0f7da1db86dd95387663c15c431f1859f3f24f8918f540de256335baf3ea",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-emilia_romagna-43066195902-1/emilia_romagna.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 398876661,
+      "release": "a6d8dc045e0b9df900a82abe921bedd6298ad5e0207670b7c9bc61a782a9773b",
+      "sha256": "ebec833372dddda5f0975ad18a635ba03788545088a11da66018da28b1648bdc",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-emilia_romagna-51958295784-1/emilia_romagna.fdmap"
     },
     {
       "continent": "EU",
