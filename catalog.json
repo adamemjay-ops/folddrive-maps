@@ -3697,11 +3697,11 @@
     },
     {
       "name": "Piemonte",
-      "revision": "2026-11-11",
-      "bytes": 456194254,
-      "release": "f2a298f486347e92378005cb017e4b062db99ae60ef96dc77c889de8bea8142d",
-      "sha256": "1ab49521ae0038aac4dc798b33fbf16fa0682a1705cca3037f98ba07533c6192",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-piemonte-43066195902-1/piemonte.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 458175810,
+      "release": "369af9c22334d53babc3e0eb9460d610b9a1f30e0054e80eeaede5df0ce601b1",
+      "sha256": "6e8cf18f470f86cd00e616bbf41095ec496c16fab8ec15bbaf214d0a83efd77b",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-piemonte-51958295784-1/piemonte.fdmap"
     },
     {
       "continent": "EU",
