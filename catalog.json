@@ -1311,11 +1311,11 @@
     },
     {
       "name": "Friuli-Venezia Giulia + Veneto",
-      "revision": "2026-11-11",
-      "bytes": 514109753,
-      "release": "be16a2b768c8c1fc273f4232b379e762384eaa8bbfd21029f40572988ee05904",
-      "sha256": "d3a03cfd9fca87bb129a3641f16088253999dd967a689892d800350c4bbba691",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-friuli_veneto-43058005786-1/friuli_veneto.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 515650584,
+      "release": "0a9acf370fec52e8aece2a6841d24bd8265c54e993f58850e55a738b9a9f03c6",
+      "sha256": "268a82c7dc3e6d81cfa2273dd83ed07bfaf6f2a2a79c8e5dd1c32dc5df5e0d85",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-friuli_veneto-51958295779-1/friuli_veneto.fdmap"
     },
     {
       "continent": "EU",
