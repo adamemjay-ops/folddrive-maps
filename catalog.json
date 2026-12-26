@@ -123,11 +123,11 @@
     },
     {
       "name": "Basilicata",
-      "revision": "2026-11-11",
-      "bytes": 79546740,
-      "release": "b7dfca3f83e4467afc187b7af5959948b9630b545663d5b075ac20d337f0eabc",
-      "sha256": "bc2fab237f3078be9cb662a7416246451ca9920b23b17e49442619ceaa2581be",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-basilicata-43066195902-1/basilicata.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 79750075,
+      "release": "1e8329f2bc24ef3696ec90274c0ba383a5b2f85970fc3d02867be657765def96",
+      "sha256": "246ad8392c5f093ace826a9451aef42773725cb1a1141f3479c30e761bc0e0b9",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-basilicata-51958295784-1/basilicata.fdmap"
     },
     {
       "continent": "EU",
