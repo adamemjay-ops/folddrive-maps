@@ -4384,11 +4384,11 @@
     },
     {
       "name": "Toscana",
-      "revision": "2026-11-11",
-      "bytes": 402305209,
-      "release": "2430e3714ee66524a55992302cdf2e7df87026fd6936fb56b6b47ba91c47c68c",
-      "sha256": "17f99900db4637be634f0b533c8fc92cab93f2f726e877dad3e949c2a09b67f8",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-toscana-43066195902-1/toscana.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 403004672,
+      "release": "35a0b2d2dee3a7859fc37297c6e03f5fea52c46f8994732e964bae8fab3c5019",
+      "sha256": "e6f6333f47d626cb6c4ab29c1738be0a9c1f380bac55408f392191916637a995",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-toscana-51958295784-1/toscana.fdmap"
     },
     {
       "name": "Trentino-Alto Adige",
