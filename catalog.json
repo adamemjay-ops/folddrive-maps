@@ -3161,11 +3161,11 @@
     },
     {
       "name": "Liguria",
-      "revision": "2026-11-11",
-      "bytes": 154657090,
-      "release": "14572478016d2773161d97b51f9ffbb69eca9f23db8b7ed2197bf17c91a99e87",
-      "sha256": "08faf410307f726629798d7d95da76103f355a2436fc29e9a925873f20f565f0",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-liguria-43066195902-1/liguria.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 154880467,
+      "release": "a75133d2e7ca257109a3c85c395a050bbc1264744fb7dfe28909118baf9fbcae",
+      "sha256": "5a2e94c74f54803ceab3ddb10f36cfeb13d8c31528f48c56aec36821bc42152f",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-liguria-51958295784-1/liguria.fdmap"
     },
     {
       "continent": "EU",
