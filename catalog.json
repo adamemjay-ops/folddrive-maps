@@ -4392,11 +4392,11 @@
     },
     {
       "name": "Trentino-Alto Adige",
-      "revision": "2026-11-11",
-      "bytes": 204338813,
-      "release": "fb7f2e9e0e7da593bdc0269bfcccec187c95d946169b1fc416622ee43e71f867",
-      "sha256": "4ea8dbf086708d048c667e1068b6c2484a8c62569ebe6ce944923ab8b91c96ce",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-trentino_alto_adige-43039274223-1/trentino_alto_adige.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 204970574,
+      "release": "d3324fcde54806ac03f9155009d164de9ae9b50c6095afb06e26f8e40a4db96e",
+      "sha256": "97ec80ad9d9c771ed69cdf1466515cedd6b4b3f6d37870b1e324000c1f2668d0",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-trentino_alto_adige-51958295747-1/trentino_alto_adige.fdmap"
     },
     {
       "continent": "EU",
