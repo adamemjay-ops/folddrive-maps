@@ -363,11 +363,11 @@
     },
     {
       "name": "Campania",
-      "revision": "2026-11-11",
-      "bytes": 196902479,
-      "release": "dcac3fba975c04dc8108f5a6938c9df3878cfb8af9f568037ef177f83154d065",
-      "sha256": "af9f70f0c6696217a0cda8589573f25f82e1f6be2ffa19c69d3a29506053e8cd",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-campania-43066195902-1/campania.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 197610840,
+      "release": "010f549af6dccf2898a60ddfc126c2ff1809ade5e300c05b93118c3685e45017",
+      "sha256": "8ee31f4fb109e42bc7951cd41c6af40ba745222a11f5e382773a10a6d80ece81",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-campania-51958295784-1/campania.fdmap"
     },
     {
       "continent": "EU",
