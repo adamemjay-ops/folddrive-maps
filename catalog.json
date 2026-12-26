@@ -3255,11 +3255,11 @@
     },
     {
       "name": "Molise",
-      "revision": "2026-11-11",
-      "bytes": 46881015,
-      "release": "c3f6c85164cfc0726cd51e189b9efba17a044569cd6894941c00b3452bafbc9b",
-      "sha256": "21412bf385b747f2b932d8eb49c94af633af22d89e3d45ec8ecccf11ef45c87b",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-molise-43066195902-1/molise.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 47020461,
+      "release": "15d31e87d793ec53e44f366f8eacab34a85bd7a4d765702220f6400e6ef0e010",
+      "sha256": "cf7cfd6eb31faebc243427db79c15f78d7b5f68fefd9448a9654dec95ecebeed",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-molise-51958295784-1/molise.fdmap"
     },
     {
       "continent": "EU",
