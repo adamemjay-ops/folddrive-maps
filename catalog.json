@@ -3183,11 +3183,11 @@
     },
     {
       "name": "Lombardia",
-      "revision": "2026-11-11",
-      "bytes": 605595832,
-      "release": "852d7bd8193e57b710671c91512001003cd0fac62a2cbd31b2b8d1ab3ef9caff",
-      "sha256": "38ca5e4c67f6f391a74e6887c11c0a7d934e0659a50aef3fd5f916e5e789edf7",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-lombardia-43066195902-1/lombardia.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 608816615,
+      "release": "ae849cdf873064c40ff974c8611f6c90441bb036eba5ac5d505491539b078f8c",
+      "sha256": "eee91f9ae44256629c6f87d9f945de25b0b2b42e0efd2904d5bd69ec1f4ae531",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-lombardia-51958295784-1/lombardia.fdmap"
     },
     {
       "continent": "EU",
