@@ -4884,11 +4884,11 @@
     },
     {
       "name": "Valle d’Aosta",
-      "revision": "2026-11-11",
-      "bytes": 36115403,
-      "release": "62441aaaa2cd90f20275a3c7cd84c5a69e5e3308a847a4b2e8e9b389fb24be9c",
-      "sha256": "d29817aea1f5f44a6fc730f087446ba005d3d167c8056cc73e1d0dca98090ca3",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-valle_aosta-43066195902-1/valle_aosta.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 36125434,
+      "release": "5b7de48468fc4b225bafd4116e98a8eb70244a19393a577d9bf4937d1d1a582b",
+      "sha256": "a7fed063884cb9b36a564228f13284295ecaa3cafd77b1d32213537962a51d32",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-valle_aosta-51958295784-1/valle_aosta.fdmap"
     },
     {
       "name": "Veneto",
