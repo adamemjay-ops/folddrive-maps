@@ -4892,11 +4892,11 @@
     },
     {
       "name": "Veneto",
-      "revision": "2026-11-11",
-      "bytes": 487103226,
-      "release": "315b15ff99091f80c01b580f1c64a03a8d189d57f1c9d4b0fb8c8166451e5f60",
-      "sha256": "232f10229af879d6cf343d7a15ea010d598b8dcd23f106ef810c2023e81e70fe",
-      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-veneto-43039274223-1/veneto.fdmap"
+      "revision": "2026-12-26",
+      "bytes": 488377989,
+      "release": "4efb3c51f53d2aad37944ad555f53ba181a11a302eae72a437b29ef31f7cffec",
+      "sha256": "9a22db4de44200f571d7a027d6b12023022d7bd6d04901a5c7b168e5e18abab3",
+      "url": "https://github.com/adamemjay-ops/folddrive-maps/releases/download/map-veneto-51958295747-1/veneto.fdmap"
     }
   ]
 }
